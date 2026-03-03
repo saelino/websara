@@ -1,0 +1,95 @@
+﻿/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fuente general */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: lightblue;
+    color: #333;
+}
+
+/* Cabecera superior */
+.contenido {
+    width: 100%;
+    text-align: center;
+}
+
+/* Imagen principal */
+.imagen img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Menú */
+.menu {
+    background-color: pink;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+.menu ul li {
+    margin: 10px 20px;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.menu ul li a:hover {
+    color: #ff9800;
+}
+
+/* Cabecera principal */
+.cabecera {
+    text-align: center;
+    padding: 20px;
+}
+
+.cabecera img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 10px;
+}
+
+/* Main */
+main {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Contenedor lateral */
+.contenedor-principal {
+    display: flex;
+    gap: 20px;
+}
+
+/* Texto principal */
+.zona-texto {
+    flex: 3;
+}
+
+.introduccion {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+/* Aside derecha */
+.sidebar {
+    flex: 1;
+    background-color: #eaeaea;
+    padding: 15px;
+    border-radius: 8px;
+}
